@@ -1,0 +1,1 @@
+# 6-A_pedik.github.io
